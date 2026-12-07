@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Лабараторна робота №2</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="container">
+    <h1>Землетруси за добу USGS</h1>
+
+    <form id="search-form" class="search-form">
+      <label for="q">Пошук за місцем</label>
+      <input id="q" name="q" type="text" placeholder="Наприклад: Japan" />
+      <button type="submit">Знайти</button>
+    </form>
+
+    <div class="status-row">
+      <p id="status"></p>
+      <button id="retry-btn" type="button" hidden>Ще раз</button>
+    </div>
+
+    <h2>Результати</h2>
+    <section id="results" class="grid"></section>
+
+    <h2>Улюблене</h2>
+    <section id="saved" class="grid"></section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
